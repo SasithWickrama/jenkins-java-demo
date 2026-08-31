@@ -7,6 +7,6 @@ public class Main {
         HelloService service = new HelloService();
 
         System.out.println(service.getMessage());
-        System.out.println("4 + 5 = " + service.add(4, 5));
+        System.out.println("2 + 3 = " + service.add(2, 3));
     }
 }
